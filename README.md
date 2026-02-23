@@ -6,16 +6,6 @@
 
 ICCV 2023
 
-<p align="center">
-    <a href="https://paperswithcode.com/sota/interactive-segmentation-on-sbd?p=simpleclick-interactive-image-segmentation">
-        <img src="https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/simpleclick-interactive-image-segmentation/interactive-segmentation-on-sbd"/>
-    </a>
-</p>
-
-<p align="center">
-  <img src="./assets/simpleclick_framework.png" alt="drawing", width="650"/>
-</p>
-
 
 ## Environment
 Training and evaluation environment: Python3.8.8, PyTorch 1.11.0, Ubuntu 20.4, CUDA 11.0. Run the following command to install required packages.
